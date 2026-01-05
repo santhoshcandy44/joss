@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://bhoomirtconline.co.in/</loc>
+<lastmod>2026-01-01T06:30:00+00:00</lastmod>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://bhoomirtconline.co.in/about-us/</loc>
+    <lastmod>2026-01-01T06:30:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://bhoomirtconline.co.in/contact-us/</loc>
+    <lastmod>2026-01-01T06:30:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://bhoomirtconline.co.in/disclaimer/</loc>
+    <lastmod>2026-01-01T06:30:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+
+  <url>
+    <loc>https://bhoomirtconline.co.in/privacy-policy/</loc>
+    <lastmod>2026-01-01T06:30:00+00:00</lastmod>
+
+    <priority>0.50</priority>
+  </url>
+
+  <url>
+    <loc>https://bhoomirtconline.co.in/terms-and-conditions/</loc>
+    <lastmod>2026-01-01T06:30:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+</urlset>

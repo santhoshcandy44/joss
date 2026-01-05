@@ -1,0 +1,20 @@
+RewriteEngine On
+
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=2678400, stale-if-error=86400"
+</IfModule>
+
+# 1️⃣ Force trailing slash on clean URLs, but skip actual files/folders
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^(.*)$ /$1/ [R=301,L]
+
+# 2️⃣ Map folder-style URLs to .html internally
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.*)/$ $1.html [L]
+
+# 3️⃣ Optional: handle non-existing pages
+# RewriteRule ^.*$ /404.html [L]
